@@ -1,0 +1,146 @@
+#calendar {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.react-calendar {
+    background-color: #EFCFE3;
+    border: 1px solid #EFCFE3;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.react-calendar__tile {
+    background-color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    padding: 12px;
+    transition: background-color 0.3s ease;
+    color: black;
+}
+
+.react-calendar__tile>abbr {
+    background-color: transparent;
+}
+
+.react-calendar__tile:enabled:hover {
+    background-color: #EA9AB2;
+}
+
+.react-calendar__tile:enabled:focus {
+    background-color: #B3DEE2;
+}
+
+.react-calendar__tile--active {
+    background-color: #B3DEE2;
+    font-weight: bold;
+}
+
+.react-calendar__tile--active>abbr {
+    background-color: transparent;
+}
+
+.react-calendar__tile--active:hover {
+    background-color: #f0f8ff;
+}
+
+.react-calendar__navigation button {
+    color: #4caf50;
+    background-color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.react-calendar__month-view__days__day--weekend>abbr {
+    background-color: transparent;
+    color: #d9534f;
+}
+
+.react-calendar__month-view__weekdays {
+    font-weight: bold;
+    font-size: 14px;
+    color: black;
+    background-color: #f0f8ff;
+}
+
+.react-calendar__month-view__weekdays__weekday {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    color: black;
+}
+
+.react-calendar__month-view__weekdays__weekday>abbr {
+    background-color: white;
+}
+
+.react-calendar__month-view__weekdays__weekday:nth-child(7),
+.react-calendar__month-view__weekdays__weekday:nth-child(6) {
+    color: #d9534f;
+}
+
+.react-calendar__navigation__label {
+    font-weight: bold;
+    text-align: center;
+}
+
+.react-calendar__navigation button {
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.react-calendar__navigation button:hover {
+    background-color: #e0f7fa;
+}
+
+.react-calendar__navigation__label>* {
+    background-color: transparent;
+    color: black;
+}
+
+.react-calendar__tile--now {
+    background: #E27396;
+    color: white;
+    font-weight: bolder;
+}
+
+.react-calendar__tile--now>abbr {
+    background: transparent;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .react-calendar {
+        padding: 5px;
+        max-width: 80%;
+        margin: auto;
+    }
+
+    .react-calendar__tile {
+        font-size: 11px;
+        padding: 5px;
+    }
+
+    .react-calendar__navigation button {
+        font-size: 12px;
+    }
+
+    .react-calendar__month-view__weekdays__weekday {
+        padding: 5px;
+    }
+
+    .react-calendar__month-view__weekdays {
+        font-size: 10px;
+    }
+
+    .react-calendar {
+        padding: 5px;
+        max-width: 100%;
+    }
+}
